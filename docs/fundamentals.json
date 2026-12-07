@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-07T01:10:27+00:00",
+ "generated": "2026-12-07T02:53:18+00:00",
  "items": {
   "1802": {
    "sales_oku": 25862.6,
@@ -816,12 +816,12 @@
    "edinet": "E01733"
   },
   "6264": {
-   "sales_oku": 114.0,
-   "sales_yoy": 140.1,
-   "capex_oku": 18.8,
-   "capex_ratio": 16.5,
-   "rnd_oku": 1.0,
-   "rnd_ratio": 0.9,
+   "sales_oku": 204.3,
+   "sales_yoy": 79.2,
+   "capex_oku": 16.3,
+   "capex_ratio": 8.0,
+   "rnd_oku": 1.6,
+   "rnd_ratio": 0.8,
    "edinet": "E01465"
   },
   "6266": {
@@ -1189,12 +1189,12 @@
    "edinet": "E02356"
   },
   "6668": {
-   "sales_oku": 126.8,
-   "sales_yoy": 12.2,
-   "capex_oku": 2.9,
-   "capex_ratio": 2.3,
-   "rnd_oku": 7.7,
-   "rnd_ratio": 6.1,
+   "sales_oku": 138.8,
+   "sales_yoy": 9.5,
+   "capex_oku": 4.5,
+   "capex_ratio": 3.2,
+   "rnd_oku": 8.3,
+   "rnd_ratio": 6.0,
    "edinet": "E02092"
   },
   "6674": {
